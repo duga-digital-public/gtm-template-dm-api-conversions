@@ -1,5 +1,5 @@
 homepage: "https://dugadigital.com"
 documentation: "https://github.com/duga-digital-public/gtm-template-dm-api-conversions#readme"
 versions:
-  - sha: 0d5ce1a99b6c6b07d08c5afaf95b31972a122e2f
+  - sha: 00ae9716d97e08d551b353488ec4e975f81e48be
     changeNotes: Initial release.
